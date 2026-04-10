@@ -1,0 +1,5 @@
+{
+  "pages": ["pages/index/index","pages/detail/detail","pages/favorites/favorites"],
+  "window": { "navigationBarBackgroundColor": "#1677ff","navigationBarTitleText": "每日资讯","navigationBarTextStyle":"white" },
+  "sitemapLocation": "sitemap.json"
+}

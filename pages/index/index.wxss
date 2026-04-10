@@ -1,0 +1,15 @@
+.container { background: #f5f7fa; min-height: 100vh; padding-bottom: 100rpx; }
+.tab-bar { white-space: nowrap; background: #fff; padding: 0 16rpx; border-bottom: 1rpx solid #f0f0f0; }
+.tab-item { display: inline-block; padding: 24rpx 28rpx; font-size: 28rpx; color: #666; white-space: nowrap; }
+.tab-item.active { color: #1677ff; font-weight: bold; border-bottom: 4rpx solid #1677ff; }
+.news-list { padding: 24rpx 0; }
+.news-card { display: flex; gap: 20rpx; background: #fff; margin: 0 24rpx 16rpx; border-radius: 16rpx; padding: 24rpx; box-shadow: 0 2rpx 8rpx rgba(0,0,0,0.06); }
+.news-left { flex: 1; }
+.news-title { font-size: 28rpx; font-weight: bold; color: #1a1a1a; display: block; margin-bottom: 16rpx; line-height: 1.5; }
+.news-meta { display: flex; gap: 12rpx; align-items: center; flex-wrap: wrap; }
+.source { font-size: 22rpx; color: #1677ff; background: #e6f4ff; padding: 2rpx 10rpx; border-radius: 8rpx; }
+.time { font-size: 22rpx; color: #999; }
+.hot { font-size: 22rpx; color: #ff7a45; }
+.news-thumb { width: 200rpx; height: 150rpx; border-radius: 12rpx; flex-shrink: 0; }
+.fav-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; padding: 24rpx 32rpx; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 -4rpx 16rpx rgba(0,0,0,0.08); font-size: 28rpx; color: #333; font-weight: bold; }
+.arrow { font-size: 40rpx; color: #999; }

@@ -1,0 +1,16 @@
+<view class="page" wx:if="{{article}}">
+  <view class="article-header">
+    <text class="article-title">{{article.title}}</text>
+    <view class="article-meta">
+      <text class="source">{{article.source}}</text>
+      <text class="time">{{article.time}}</text>
+      <text class="hot">🔥 {{article.hot}}</text>
+    </view>
+  </view>
+  <view class="article-body">
+    <text class="article-content">{{article.content}}</text>
+  </view>
+  <view class="article-footer">
+    <button class="fav-btn" bindtap="toggleFav">⭐ 收藏本文</button>
+  </view>
+</view>

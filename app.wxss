@@ -1,0 +1,4 @@
+page { background: #f5f7fa; font-family: -apple-system, sans-serif; }
+.container { min-height: 100vh; }
+.card { background: #fff; border-radius: 16rpx; padding: 24rpx; margin: 0 24rpx 20rpx; box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.06); }
+.section-title { font-size: 32rpx; font-weight: bold; color: #333; padding: 24rpx 32rpx 16rpx; }
